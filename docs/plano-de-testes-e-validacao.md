@@ -90,4 +90,4 @@ Distribuir e registrar responsabilidades de forma explícita, sem presumir nomes
 |---|---|---|---|
 | Preencher pela equipe | Ex.: requisitos, modelagem, testes, protótipo ou revisão | Links e identificadores verificáveis | Evidência da atividade |
 
-Dividir o trabalho em tarefas revisáveis, compartilhar decisões e registrar a contribuição por artefatos, histórico de commits e revisões, não apenas por quantidade de commits. Cada integrante deve comunicar impedimentos e revisar o trabalho de outra pessoa sempre que possível.
+Dividir o trabalho em tarefas revisáveis, compartilhar decisões e registrar a colaboração por artefatos, histórico de commits e revisões, não apenas por quantidade de commits. Cada integrante deve comunicar impedimentos e revisar o trabalho de outra pessoa sempre que possível.
