@@ -3,4 +3,4 @@ Artefatos de Engenharia de Software do projeto ACENDE SP - Marketplace de Energi
 
 ## Documentação
 
-- [Plano de testes, validação, fluxo Git e roteiro de apresentação](docs/plano-de-testes-e-validacao.md)
+- [Plano de testes, validação, fluxo Git](docs/plano-de-testes-e-validacao.md)
