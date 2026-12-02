@@ -91,15 +91,3 @@ Distribuir e registrar responsabilidades de forma explícita, sem presumir nomes
 | Preencher pela equipe | Ex.: requisitos, modelagem, testes, protótipo ou revisão | Links e identificadores verificáveis | Evidência da atividade |
 
 Dividir o trabalho em tarefas revisáveis, compartilhar decisões e registrar a contribuição por artefatos, histórico de commits e revisões, não apenas por quantidade de commits. Cada integrante deve comunicar impedimentos e revisar o trabalho de outra pessoa sempre que possível.
-
-## 7. Roteiro de apresentação (~2 min 30 s)
-
-> Olá! Vamos apresentar o ACENDE SP, um marketplace de energia solar pensado para aproximar consumidores, fornecedores e instaladores. A proposta reúne catálogo, busca e filtros, páginas de produtos, contato com fornecedores, cadastro de empresas e profissionais e uma área de usuário com favoritos. Também considera a divulgação patrocinada e as comissões como formas de monetização, que precisam ser explicadas de forma transparente.
->
-> Para verificar se a solução atende aos requisitos, organizamos os testes em níveis. Primeiro, testamos componentes, como a validação de formulários e a lógica de filtros. Depois, verificamos a integração entre catálogo, conta, favoritos e contato. Em seguida, percorremos os fluxos no sistema como um todo. Por fim, fazemos a validação com consumidores e fornecedores, que representam os principais perfis de uso.
->
-> Os cenários incluem situações positivas e negativas. Por exemplo: encontrar um produto usando filtros, abrir seus detalhes e iniciar o contato; e também pesquisar algo sem resultados, enviar um cadastro incompleto ou tentar contato quando o serviço está indisponível. Esperamos mensagens claras, sem indicar sucesso quando uma ação falhar. Para conteúdo patrocinado, vamos verificar se a identificação é visível e se informações comerciais não são inventadas ou confundidas com resultados orgânicos.
->
-> Na validação com usuários, vamos pedir tarefas concretas, observar dúvidas e dificuldades e registrar os resultados sem coletar dados pessoais desnecessários. Cada falha terá passos para reprodução, impacto, evidência segura, responsável e prioridade. Depois da correção, repetiremos o teste original e os testes de regressão antes de fechar a ocorrência.
->
-> Também adotamos um fluxo de colaboração: branches curtas, commits objetivos e Pull Requests revisados antes de integrar à branch principal. As responsabilidades e contribuições dos integrantes serão registradas por tarefas e artefatos verificáveis. Assim, o plano liga requisitos, testes, correções e trabalho em equipe, ajudando a evoluir o ACENDE SP com clareza e confiança. Obrigado!
